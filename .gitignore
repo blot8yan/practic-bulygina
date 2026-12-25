@@ -10,6 +10,3 @@ converted/
 # Системные файлы
 .DS_Store
 Thumbs.db
-
-# Секреты (на будущее)
-.env
